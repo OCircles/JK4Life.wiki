@@ -6,6 +6,8 @@ All the data is currently contained in the [patches.xml](https://github.com/OCir
 
 ### Speedballz
 
+A mod for speedrunning the game extra fast
+
 	* All force powers + weapons
 
 	* Always dark side alignment, keeps light side powers regardless
@@ -16,24 +18,20 @@ All the data is currently contained in the [patches.xml](https://github.com/OCir
 
 Basically this just lets you splice smaller clips together for a segmented video or something
 
-* Prevents GUI messages such as when you're using a force power or picking up an item
+	* Prevents GUI messages such as when you're using a force power or picking up an item
 
-* Prevents some UI in-game menu sounds
+	* Prevents some UI in-game menu sounds
 
 ### Timer
 
 Sort of a segment timer for speedrunning-- really nice for trick/route comparisons.
 
-* Replaces the framerate indicator with a timer (not legit IGT, doesn't take save-loads into account)
+	* Replaces the framerate indicator with a timer (not legit IGT, doesn't take save-loads into account)
 
-* Display timer by using "framerate" command or starting the game with -framerate argument
+	* Display timer by using "framerate" command or starting the game with -framerate argument
 
 ## Mysteries of the Sith
 
 ### Timer
 
-Sort of a segment timer for speedrunning-- really nice for trick/route comparisons.
-
-* Replaces the framerate indicator with a timer (not legit IGT, doesn't take save-loads into account)
-
-* Display timer by using "framerate" command or starting the game with -framerate argument
+	[Same as the one for JK](https://github.com/OCircles/JK4Life/wiki/Assembly-Patches#timer)
