@@ -34,4 +34,4 @@ Sort of a segment timer for speedrunning-- really nice for trick/route compariso
 
 ### Timer
 
-	[Same as the one for JK](https://github.com/OCircles/JK4Life/wiki/Assembly-Patches#timer)
+[Same as the one for JK](https://github.com/OCircles/JK4Life/wiki/Assembly-Patches#timer)
